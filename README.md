@@ -14,4 +14,4 @@ Ditto (personal use) — local-LLM RAG trained on 7 years of group-chat DMs
 
 Murph on the Move (personal use) — iOS app that geolocates every leg of my NYC commute
 
-More at [murph.ing](murph.ing) · [Medium](https://medium.com/@three-things) · [LinkedIn](https://www.linkedin.com/in/mmurph24/)
+More at [murph.ing](https://murph.ing) · [Medium](https://medium.com/@three-things) · [LinkedIn](https://www.linkedin.com/in/mmurph24/)
